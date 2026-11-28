@@ -1,6 +1,5 @@
-[Vinyl_Official_Site_FAQ_Vinyl_Only(1).html](https://github.com/user-attachments/files/35544900/Vinyl_Official_Site_FAQ_Vinyl_Only.1.html)# -
-Vinyl Music Player — музыкальный плеер для Android с интерфейсом в стиле винилового проигрывателя. Медиатека, избранное, плейлисты, папки, интернет-радио и музыкальные эффекты.
-[Uploadi<!DOCTYPE html>
+[Vinyl_Official_Site_FAQ_Vinyl_Only(1).html](https://github.com/user-attachments/files/35544905/Vinyl_Official_Site_FAQ_Vinyl_Only.1.html)
+<!DOCTYPE html>
 
 <html lang="ru">
 <head>
@@ -2962,5 +2961,3 @@ Vinyl Music Player — музыкальный плеер для Android с ин�
 
 </body>
 </html>
-ng Vinyl_Official_Site_FAQ_Vinyl_Only(1).html…]()
-
